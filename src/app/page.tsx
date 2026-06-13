@@ -1,3 +1,4 @@
+import TypingTest from "@/components/TypingTest";
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white flex flex-col items-center justify-center px-6">
@@ -49,6 +50,7 @@ export default function Home() {
           </div>
         </div>
       </div>
+      <TypingTest />
     </main>
   );
 }
